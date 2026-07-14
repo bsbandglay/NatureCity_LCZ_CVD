@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-07-14T11:07:58.615671+00:00",
+  "_captured_run_id": "r_e4e6374fbb56479bad9b2eae0c0f9708",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lcz_550m1tv_RR1 (11 rows, 8 columns).",
+    "NOTE: Wrote lcz_550m1tv_RR2 (11 rows, 16 columns)."
+  ],
+  "output_contains": [
+    "model1: age adjusted",
+    "model11: model3 + noise",
+    "1.04 (1.01, 1.08)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

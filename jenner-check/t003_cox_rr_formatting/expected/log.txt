@@ -1,0 +1,23 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T020019Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA lcz_550m1tv_RR1
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote lcz_550m1tv_RR1 (11 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lcz_550m1tv_RR2
+
+
+NOTE: Read 11 rows from lcz_550m1tv_RR1.
+NOTE: Wrote lcz_550m1tv_RR2 (11 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=lcz_550m1tv_RR2
+
+NOTE: PROC PRINT completed: 11 observations printed, 7 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_descr_means_percentiles",
+  "source_file": "m.0.2.descriptive_lcz_550m.sas",
+  "source_blob_sha": "f891aa1fc5a5d25d6e6187afc5fd9415bec6a2b5",
+  "source_commit": "2986f0fbead329e44ef707264be3aaf24cdfb06e",
+  "notes": "Author's two descriptive PROC MEANS blocks over the full LCZ exposure var list: the StackODSOutput percentile table (P1 P5 P25 P50 P75 P95 P99) and the summary table (n nmiss min max mean std q1 median q3 qrange). Var lists and options verbatim; the upstream ODS EXCEL wrapper to an absolute /proj path was dropped so tables land in the listing. External 'seven' replaced with a synthetic 80-row dataset holding the same 22 lcz_550m*tv columns."
+}
