@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-07-14T11:03:20.994806+00:00",
+  "_captured_run_id": "r_3f1ce5e8f3b7488e861187aac5b07231",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT data=seven",
+    "NOTE: Wrote seven (60 rows, 12 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "output_contains": [
+    "Analysis Variable : lcz_550m1tv",
+    "Analysis Variable : lcz_550m_nature_tv"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

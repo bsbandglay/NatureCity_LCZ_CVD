@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-07-14T11:04:40.869121+00:00",
+  "_captured_run_id": "r_ff2e8b6bb744453d9152a00ce41d4987",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote seven (80 rows, 23 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "output_contains": [
+    "lcz_550m_nature_tv",
+    "Quartile Range"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

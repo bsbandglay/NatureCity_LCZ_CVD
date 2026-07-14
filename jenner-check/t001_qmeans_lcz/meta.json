@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_qmeans_lcz",
+  "source_file": "m.0.2.descriptive_lcz_550m.sas",
+  "source_blob_sha": "f891aa1fc5a5d25d6e6187afc5fd9415bec6a2b5",
+  "source_commit": "2986f0fbead329e44ef707264be3aaf24cdfb06e",
+  "notes": "Author's %qmeans macro (PROC MEANS with CLASS by quantile class q&var) and its calls, excerpted verbatim. External 'seven' dataset (built by an out-of-repo readin %include) replaced with a synthetic 60-row seven carrying the same lcz_550m*tv exposure columns and matching q* quantile-class columns."
+}

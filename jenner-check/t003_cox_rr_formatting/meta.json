@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cox_rr_formatting",
+  "source_file": "m.2.1.cox_cvd_lcz_550m_main_v1.sas",
+  "source_blob_sha": "c11f6fe4c5e7b393295c0bf9f37bac977b5819a2",
+  "source_commit": "2986f0fbead329e44ef707264be3aaf24cdfb06e",
+  "notes": "The rate-ratio output-formatting DATA step from inside the author's %submodel macro: RR string assembly, per-IQR hazard ratios via exp(estimate +/- 1.96*stderr), index()-based variable matching, and the modelno->adjustment-model labels. DATA step body verbatim; enclosing %submodel macro vars (keyexp/event/data) supplied via %let so it runs standalone. The external %mphreg9 Cox macro (proprietary, not in repo) is replaced by a synthetic _RR1 parameter-estimates dataset of the same column shape (variable, Estimate, StdErr, HazardRatio, LCL, UCL, ProbChisq, modelno)."
+}
